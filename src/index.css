@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  /* Sleek Interface Palette */
+  --color-background: #f1f5f9;
+  --color-surface-container-low: #f8fafc;
+  --color-surface-container: #f1f5f9;
+  --color-surface-container-high: #e2e8f0;
+  --color-surface-container-highest: #cbd5e1;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-dim: #94a3b8;
+
+  /* Primary Palette */
+  --color-primary: #2563eb;
+  --color-primary-container: #3b82f6;
+  --color-on-primary: #ffffff;
+  
+  /* Sidebar Specific */
+  --color-sidebar: #0f172a;
+  --color-on-sidebar: #ffffff;
+  --color-on-sidebar-variant: #94a3b8;
+
+  /* Neutral/Outline */
+  --color-on-surface: #1e293b;
+  --color-on-surface-variant: #64748b;
+  --color-outline: #94a3b8;
+  --color-outline-variant: #e2e8f0;
+
+  /* Custom Radius (Sleek) */
+  --radius-xl: 1rem;
+  --radius-lg: 0.5rem;
+  --radius-md: 0.375rem;
+  --radius-sm: 0.25rem;
+  
+  /* Shadows */
+  --shadow-sleek: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-surface font-sans antialiased;
+  }
+}
+
+@layer components {
+  .cta-gradient {
+    @apply bg-linear-to-b from-[#3b82f6] to-[#2563eb];
+  }
+  
+  .card-sleek {
+    @apply bg-surface-container-lowest rounded-xl border border-outline-variant shadow-sleek;
+  }
+}
+
+
